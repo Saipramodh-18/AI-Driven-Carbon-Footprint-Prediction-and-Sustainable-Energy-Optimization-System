@@ -1,0 +1,2 @@
+# AI-Driven-Carbon-Footprint-Prediction-and-Sustainable-Energy-Optimization-System
+This project aims to develop an Artificial Intelligence-based system that predicts carbon emissions and helps reduce energy consumption. The system uses Machine Learning algorithms to analyze electricity usage, fuel consumption, and energy consumption patterns to estimate the carbon footprint of individuals, buildings, or industries. 
